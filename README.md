@@ -62,3 +62,4 @@ Set a snapshot retention policy on day one. I keep five per machine and rotate o
 Parallels and Parallels Desktop are trademarks of Parallels International GmbH. Windows is a trademark of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by either company.
 
 <!-- m:2a5116305d -->
+
